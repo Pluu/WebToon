@@ -11,7 +11,7 @@ paging = "3.5.3"
 nav3Core = "1.2.2"
 
 # 3rd-party
-dagger = "2.60.1"
+dagger = "2.61"
 kotlin = "2.4.21"
 ksp = "2.3.15"
 kotlin-coroutine = "1.11.0"
