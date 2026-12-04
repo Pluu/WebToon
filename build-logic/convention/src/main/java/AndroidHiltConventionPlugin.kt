@@ -17,6 +17,8 @@ class AndroidHiltConventionPlugin : Plugin<Project> {
                 // Hilt
                 implementation(libs.findLibrary("dagger-hilt-android"))
                 ksp(libs.findLibrary("dagger-hilt-compiler"))
+                // https://github.com/google/dagger/issues/5415
+                ksp(libs.findLibrary("kotlin-metadata-jvm"))
             }
         }
     }
