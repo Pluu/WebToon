@@ -11,7 +11,6 @@ dependencies {
     implementation(libs.androidX.appcompat)
     implementation(libs.androidX.core.ktx)
     implementation(libs.androidX.fragment.ktx)
-    compileOnly(libs.androidX.viewBinding)
 
     testImplementation(libs.androidX.arch.coreTesting)
     testImplementation(libs.androidX.lifecycle.runtimeTesting)
