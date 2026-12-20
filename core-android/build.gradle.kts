@@ -7,10 +7,10 @@ android {
 }
 
 dependencies {
-    implementation(libs.androidX.activity.ktx)
+    implementation(libs.androidX.activity)
     implementation(libs.androidX.appcompat)
-    implementation(libs.androidX.core.ktx)
-    implementation(libs.androidX.fragment.ktx)
+    implementation(libs.androidX.core)
+    implementation(libs.androidX.fragment)
 
     testImplementation(libs.androidX.arch.coreTesting)
     testImplementation(libs.androidX.lifecycle.runtimeTesting)

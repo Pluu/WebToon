@@ -9,8 +9,8 @@ android {
 
 dependencies {
     // AndroidX
-    implementation(libs.androidX.core.ktx)
-    implementation(libs.androidX.fragment.ktx)
+    implementation(libs.androidX.core)
+    implementation(libs.androidX.fragment)
     implementation(libs.androidX.preference)
     // Disabling to work with Alpha
 //    api(platform(libs.androidX.compose.bom))

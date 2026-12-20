@@ -12,7 +12,7 @@ dependencies {
     implementation(projects.uiCommon)
     implementation(projects.compose)
 
-    implementation(libs.androidX.core.ktx)
+    implementation(libs.androidX.core)
     implementation(libs.androidX.core.splashScreen)
 
     // Compose

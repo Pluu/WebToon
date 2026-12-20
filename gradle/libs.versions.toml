@@ -4,8 +4,8 @@ agp = "9.6.0-rc01"
 # AndroiX
 activity = "1.14.0-alpha03"
 ## https://developer.android.com/develop/ui/compose/bom/bom-mapping
-compose-bom = "2026.12.00"
-lifecycle = "2.12.0-alpha07"
+compose-bom = "2026.12.01"
+lifecycle = "2.12.0-rc01"
 room = "2.8.5"
 paging = "3.5.3"
 nav3Core = "1.2.2"
@@ -13,18 +13,18 @@ nav3Core = "1.2.2"
 # 3rd-party
 dagger = "2.61"
 kotlin = "2.5.0"
-ksp = "2.3.15"
+ksp = "2.3.16"
 kotlin-coroutine = "1.11.0"
 okhttp = "5.5.1"
 
 [libraries]
 # AndroidX
-androidX-activity-ktx = { module = "androidx.activity:activity", version.ref = "activity" }
+androidX-activity= { module = "androidx.activity:activity", version.ref = "activity" }
 androidX-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
 androidX-arch-coreTesting = "androidx.arch.core:core-testing:2.2.0"
 androidX-appcompat = "androidx.appcompat:appcompat:1.8.0"
 androidX-browser = "androidx.browser:browser:1.10.0"
-androidX-core-ktx = "androidx.core:core-ktx:1.20.0-rc01"
+androidX-core= "androidx.core:core:1.20.0"
 androidX-core-splashScreen = "androidx.core:core-splashscreen:1.2.0"
 androidX-compose-bom = { module = "androidx.compose:compose-bom-alpha", version.ref = "compose-bom" }
 androidX-compose-foundation = { module = "androidx.compose.foundation:foundation" }
@@ -40,7 +40,7 @@ androidX-compose-uiTestManifest = { module = "androidx.compose.ui:ui-test-manife
 androidX-compose-ui-test = { module = "androidx.compose.ui:ui-test" }
 androidX-compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
 androidX-constraintlayout-compose = "androidx.constraintlayout:constraintlayout-compose:1.1.2"
-androidX-fragment-ktx = "androidx.fragment:fragment:1.9.1"
+androidX-fragment = "androidx.fragment:fragment:1.9.2"
 androidX-hilt-navigation-compose = "androidx.hilt:hilt-navigation-compose:1.4.0"
 androidX-lifecycle-runtimeTesting = { module = "androidx.lifecycle:lifecycle-runtime-testing", version.ref = "lifecycle" }
 androidX-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
@@ -82,7 +82,7 @@ junit = "junit:junit:4.13.2"
 assertJ = "org.assertj:assertj-core:3.27.7"
 mockito = "org.mockito:mockito-core:5.25.0"
 
-errorprone = "com.google.errorprone:error_prone_annotations:2.53.0"
+errorprone = "com.google.errorprone:error_prone_annotations:2.54.0"
 
 # Dependencies of the included build-logic
 android-gradlePlugin = { module = "com.android.tools.build:gradle-api", version.ref = "agp" }

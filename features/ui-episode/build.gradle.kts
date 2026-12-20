@@ -17,7 +17,7 @@ dependencies {
     implementation(projects.uiCommon)
     implementation(projects.compose)
 
-    implementation(libs.androidX.core.ktx)
+    implementation(libs.androidX.core)
     implementation(libs.androidX.paging.runtime)
     implementation(libs.androidX.paging.compose)
     implementation(libs.androidX.hilt.navigation.compose)
