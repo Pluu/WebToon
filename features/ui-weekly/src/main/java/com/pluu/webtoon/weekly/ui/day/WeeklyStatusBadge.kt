@@ -1,8 +1,8 @@
 package com.pluu.webtoon.weekly.ui.day
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.style.contentPadding
-import androidx.compose.foundation.style.styleable
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -21,11 +21,11 @@ fun WeeklyStatusBadge(
         text = text,
         color = Color.White,
         modifier = modifier
-            .styleable {
-                background(backgroundColor)
-                shape(RoundedCornerShape(4.dp))
-                contentPadding(horizontal = 6.dp, vertical = 2.dp )
-            }
+            .background(
+                color = backgroundColor,
+                shape = RoundedCornerShape(4.dp)
+            )
+            .padding(horizontal = 6.dp, vertical = 2.dp)
     )
 }
 

@@ -1,9 +1,9 @@
 package com.pluu.webtoon.episode.ui.compose
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.style.fillWidth
-import androidx.compose.foundation.style.styleable
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LocalContentColor
@@ -36,10 +36,9 @@ internal fun EpisodeInfoUi(
     onFirstClicked: () -> Unit
 ) {
     Row(
-        modifier = modifier.styleable {
-            fillWidth()
-            background(backgroundColor)
-        }
+        modifier = modifier
+            .fillMaxWidth()
+            .background(backgroundColor)
     ) {
         CompositionLocalProvider(
             LocalContentColor provides contentColor

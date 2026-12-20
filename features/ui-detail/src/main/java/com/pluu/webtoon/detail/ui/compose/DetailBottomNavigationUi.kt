@@ -1,13 +1,14 @@
 package com.pluu.webtoon.detail.ui.compose
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.style.styleable
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
@@ -87,13 +88,13 @@ private fun BottomNavigationButton(
 ) {
     Column(modifier = modifier) {
         TextButton(
-            modifier = Modifier
-                .styleable {
-                    height(48.dp)
-                    if (!isEnable) {
-                        background(Color.Gray)
-                    }
-                },
+            modifier = if (isEnable) {
+                Modifier.height(48.dp)
+            } else {
+                Modifier
+                    .height(48.dp)
+                    .background(Color.Gray)
+            },
             shape = RoundedCornerShape(0.dp),
             enabled = isEnable,
             onClick = onClicked,
